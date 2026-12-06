@@ -1,18 +1,10 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:*M Rohan Kartik* | | **Reg. No.:*26011412* | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:*6.12.2026* | | **Batch / Section:*260DJ108* | |
 
 ---
-# EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
-
-| **Name:TRILOKESH JEYANTH V** | | **Reg. No.:26007595** | |
-|---|---|---|---|
-| **Date:4.12.2026** | | **Batch / Section:26ODJ121** | |
-
----
-
 ## AIM
 
 To measure the output voltage with respect to the displacement of the core of an LVDT (in both positive and negative directions) using the Virtual Lab, and to find the graphical relationship between the two.
